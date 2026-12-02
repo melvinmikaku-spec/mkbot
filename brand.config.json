@@ -79,7 +79,7 @@
         "css_variable_prefix": "--brand"
     },
     "platform": {
-        "name": "Mk bot",
+        "name": "Mk",
         "i18n": {
             "default_language": "EN"
         },
